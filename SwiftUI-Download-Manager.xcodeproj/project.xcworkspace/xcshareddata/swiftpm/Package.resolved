@@ -1,0 +1,15 @@
+{
+  "originHash" : "3327de504b202951dad661c7d8c90572407786c652133ca8b53af2f7ff2b016e",
+  "pins" : [
+    {
+      "identity" : "downloadsdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/DileepDucs/DownloadSDK.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "b8a1d93c2a59f9ba710a12608eccec7d7abfcba1"
+      }
+    }
+  ],
+  "version" : 3
+}

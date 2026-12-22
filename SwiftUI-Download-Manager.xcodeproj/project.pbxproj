@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		723792E130DAA32C00CC420E /* DownloadSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 723792E030DAA32C00CC420E /* DownloadSDK */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		723792AD30DA95AB00CC420E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				723792E130DAA32C00CC420E /* DownloadSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = "SwiftUI-Download-Manager";
 			packageProductDependencies = (
+				723792E030DAA32C00CC420E /* DownloadSDK */,
 			);
 			productName = "SwiftUI-Download-Manager";
 			productReference = 7237929F30DA95AA00CC420E /* SwiftUI-Download-Manager.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 7237929630DA95AA00CC420E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				723792DF30DAA32C00CC420E /* XCRemoteSwiftPackageReference "DownloadSDK" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 723792A030DA95AA00CC420E /* Products */;
 			projectDirPath = "";
@@ -578,6 +587,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		723792DF30DAA32C00CC420E /* XCRemoteSwiftPackageReference "DownloadSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/DileepDucs/DownloadSDK.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		723792E030DAA32C00CC420E /* DownloadSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 723792DF30DAA32C00CC420E /* XCRemoteSwiftPackageReference "DownloadSDK" */;
+			productName = DownloadSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7237929730DA95AA00CC420E /* Project object */;
 }
